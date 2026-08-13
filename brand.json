@@ -1,0 +1,28 @@
+{
+  "name": "LUMIÈRE",
+  "slug": "lumiere",
+  "scheme": "lumiere",
+  "bundle": "com.localgovy.lumiere",
+  "tagline": "A meticulously curated gastronomic experience.",
+  "hero_eyebrow": "TASTING MENU · SPRING",
+  "hero_title": "L'Éveil du Printemps",
+  "hero_sub": "A meticulously curated seven-course journey celebrating the vibrant renewal of seasonal ingredients.",
+  "hero_cta": "EXPLORE",
+  "ai_name": "Lumière Concierge",
+  "ai_powered": "Powered by Lumière AI",
+  "loyalty": "Lumière Society",
+  "order_prefix": "LUM",
+  "promos": {
+    "LUMIERE10": 0.1,
+    "SPRING15": 0.15,
+    "NEWGUEST": 0.1
+  },
+  "promo_hint": "LUMIERE10, SPRING15, or NEWGUEST",
+  "website": "https://www.lumiere.dining",
+  "location_key": "@lumiere_selected_location",
+  "android_bg": "#fcf9f8",
+  "ui_style": "light",
+  "status_bar": "dark",
+  "browse_title": "The Menu",
+  "pickup_label": "Order ahead"
+}
